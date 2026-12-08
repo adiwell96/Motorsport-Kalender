@@ -1,6 +1,6 @@
 {
   "series": "gtopen",
-  "source": "https://gtopen.gtsport.es/blog/2027-gt-open-provisional-calendar-announced",
+  "source": "https://gtopen.gtsport.es/blog/gt-sport-announces-one-slight-change-in-its-2027-racing-calendar",
   "weekends": [
     {
       "event": "Runde 1: Portimão",
@@ -24,11 +24,11 @@
       "note": "Vorläufiger Kalender; Datum = Renntag laut Veranstalter, das komplette Wochenende folgt mit dem Zeitplan."
     },
     {
-      "event": "Runde 4: Hockenheimring",
-      "location": "Hockenheimring, Deutschland",
-      "from": "2027-06-13",
-      "to": "2027-06-13",
-      "note": "Vorläufiger Kalender; Datum = Renntag laut Veranstalter, das komplette Wochenende folgt mit dem Zeitplan."
+      "event": "Runde 4: Misano",
+      "location": "Misano World Circuit Marco Simoncelli, Italien",
+      "from": "2027-06-04",
+      "to": "2027-06-06",
+      "note": "Vorläufiger Kalender; ersetzt Hockenheim (11.–13.06.) wegen Überschneidung mit den 24h Le Mans."
     },
     {
       "event": "Runde 5: Hungaroring",
