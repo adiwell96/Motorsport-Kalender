@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Motorsport-Total.com//NONSGML kigkonsult.se iCalcreator 2.39.1//
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-UID:6247d687-1d85-48ce-9b0d-797e6efedf9a
+UID:9cd768b6-ec30-45e0-bcb3-f7ce5f9f0bee
 X-WR-CALNAME:Motorsport-Total.com
 X-WR-CALDESC:Motorsport-Total.com
 X-WR-TIMEZONE:Europe/Berlin
@@ -30,7 +30,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2373874e33e74d049adc7bbd547911a3
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -49,7 +49,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:270b632137b56a48dd05c091225634ba
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Asian-Le-Mans-Series-Events im Überblick\nhttps://www.moto
  rsport-total.com/asian-le-mans-series/termin-kalender\nMehr Asian-Le-Mans-
@@ -68,7 +68,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e3fd383f6ed435f35f70175031cb4697
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Asian-Le-Mans-Series-Events im Überblick\nhttps://www.moto
  rsport-total.com/asian-le-mans-series/termin-kalender\nMehr Asian-Le-Mans-
@@ -87,7 +87,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ddf04b87a8185a52f909d591c412040f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye Dakar-Events im Überblick\nhttps://www.motorsport-t
  otal.com/dakar/termin-kalender\nMehr Rallye Dakar-Infos\nhttps://www.motor
@@ -106,7 +106,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:fdec2825125c1caae9c02917a86cc70d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -125,7 +125,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:85eb6c475d5bff84104fb456bfd19e98
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -144,7 +144,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:06bb5972b23ee930944d21c6a8f8c132
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -163,7 +163,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4214d02476ef1b3c4457383dcb6add9c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -182,7 +182,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:21bc599fa4dd7ac5d5367f4398458adc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
  /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
@@ -203,7 +203,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:1ed6f515f06b75cff41491cceee3146c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 12h Bathurst-Events im Überblick\nhttps://www.motorsport-t
  otal.com/12-stunden-von-bathurst/termin-kalender\nMehr 12h Bathurst-Infos
@@ -221,27 +221,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:364dbe79f9e66cf4b8c19ebdc4f1b2db
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Asian-Le-Mans-Series-Events im Überblick\nhttps://www.moto
- rsport-total.com/asian-le-mans-series/termin-kalender\nMehr Asian-Le-Mans-
- Series-Infos\nhttps://www.motorsport-total.com/asian-le-mans-series/news
-DTSTART;TZID=Europe/Berlin:20270219T000000
-DTEND;TZID=Europe/Berlin:20270221T000000
-LOCATION:Asian-Le-Mans-Series: 4h Portimao 1 / Portugal\, Portimao
-SUMMARY:Asian-Le-Mans-Series: 4h Portimao 1 / Portugal
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:acf567b71926de1717a5575303627df2
-DTSTAMP:20261231T231035Z
+UID:5f44a863ff61f87f54a536470a78481b
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -259,35 +240,16 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c16b1b465f15e24754e2c318eaf6a765
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
- otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
- otorsport-total.com/superbike/news
-DTSTART;TZID=Europe/Berlin:20270219T000000
-DTEND;TZID=Europe/Berlin:20270222T000000
-LOCATION:Superbike-WM: Australien / Phillip Island\, Phillip Island
-SUMMARY:Superbike-WM: Australien / Phillip Island
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:2d79a05ad2abf9c1c8d5ee60f1b0189e
-DTSTAMP:20261231T231035Z
+UID:f3163d956bd8e35a077939ee39549c1b
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Asian-Le-Mans-Series-Events im Überblick\nhttps://www.moto
  rsport-total.com/asian-le-mans-series/termin-kalender\nMehr Asian-Le-Mans-
  Series-Infos\nhttps://www.motorsport-total.com/asian-le-mans-series/news
-DTSTART;TZID=Europe/Berlin:20270221T000000
-DTEND;TZID=Europe/Berlin:20270222T000000
-LOCATION:Asian-Le-Mans-Series: 4h Portimao 2 / Portugal\, Portimao
-SUMMARY:Asian-Le-Mans-Series: 4h Portimao 2 / Portugal
+DTSTART;TZID=Europe/Berlin:20270219T000000
+DTEND;TZID=Europe/Berlin:20270221T000000
+LOCATION:Asian-Le-Mans-Series: 4h Portimao 1 / Portugal\, Portimao
+SUMMARY:Asian-Le-Mans-Series: 4h Portimao 1 / Portugal
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-IMPORTANCE:TRUE
@@ -297,8 +259,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a1b9164545aa0a67476e4a0772d201a4
-DTSTAMP:20261231T231035Z
+UID:926b3bab4486689e8cd0d4868e9e5c00
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -316,8 +278,46 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:679c93476d8b9b8e6f4349994f7ded11
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
+ otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
+ otorsport-total.com/superbike/news
+DTSTART;TZID=Europe/Berlin:20270219T000000
+DTEND;TZID=Europe/Berlin:20270222T000000
+LOCATION:Superbike-WM: Australien / Phillip Island\, Phillip Island
+SUMMARY:Superbike-WM: Australien / Phillip Island
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:c5f95c8dafb42138fbc3b91b42e8ccb0
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Asian-Le-Mans-Series-Events im Überblick\nhttps://www.moto
+ rsport-total.com/asian-le-mans-series/termin-kalender\nMehr Asian-Le-Mans-
+ Series-Infos\nhttps://www.motorsport-total.com/asian-le-mans-series/news
+DTSTART;TZID=Europe/Berlin:20270221T000000
+DTEND;TZID=Europe/Berlin:20270222T000000
+LOCATION:Asian-Le-Mans-Series: 4h Portimao 2 / Portugal\, Portimao
+SUMMARY:Asian-Le-Mans-Series: 4h Portimao 2 / Portugal
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:1fa52385d85392fdfcfa5e296396b66f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -335,27 +335,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:fd05bda93e0ad51b3a506d361eb990dc
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
- l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
- rsport-total.com/v8-supercars/news
-DTSTART;TZID=Europe/Berlin:20270226T000000
-DTEND;TZID=Europe/Berlin:20270301T000000
-LOCATION:Supercars: Eastern Creek / New South Wales\, Eastern Creek
-SUMMARY:Supercars: Eastern Creek / New South Wales
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:4046f006fa092d498ce2d365c7711f0d
-DTSTAMP:20261231T231035Z
+UID:c8cafaf901950273b35203311f61e5c6
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -373,8 +354,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:3827bc5707794eecb840f453fd1f0528
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
+ rsport-total.com/v8-supercars/news
+DTSTART;TZID=Europe/Berlin:20270226T000000
+DTEND;TZID=Europe/Berlin:20270301T000000
+LOCATION:Supercars: Eastern Creek / New South Wales\, Eastern Creek
+SUMMARY:Supercars: Eastern Creek / New South Wales
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:5bfbe3524df225ce5df6f2de8dd16fda
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -393,7 +393,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e78c044743c2368c27e0c303c3c729bd
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -412,7 +412,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:877689667c56e5082052186598a34caf
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -431,7 +431,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:aaa1ebf6c8aa44882cb4f9f1651b352e
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -450,7 +450,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:31a52bcd595503811f3083ebb313e664
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -468,27 +468,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:e1669e6a5c36957951539dfb8e41571b
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
- rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
- news
-DTSTART;TZID=Europe/Berlin:20270313T000000
-DTEND;TZID=Europe/Berlin:20270314T000000
-LOCATION:RCN: RCN1 / Nürburg\, Nürburgring
-SUMMARY:RCN: RCN1 / Nürburg
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:bd2241453ad8259c7a60c78cbaa03b23
-DTSTAMP:20261231T231035Z
+UID:9dfef1f367cdba43051b28d7158b0470
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -506,8 +487,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:b2a26fc79fe3812af8cc4521e88291f4
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
+ rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
+ news
+DTSTART;TZID=Europe/Berlin:20270313T000000
+DTEND;TZID=Europe/Berlin:20270314T000000
+LOCATION:RCN: RCN1 / Nürburg\, Nürburgring
+SUMMARY:RCN: RCN1 / Nürburg
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:a66e7f83b26de15fef7b721f75affee6
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -525,65 +525,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5d9ab3ca59a690fb1ce02eab0fba64b2
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
- l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
- rsport-total.com/v8-supercars/news
-DTSTART;TZID=Europe/Berlin:20270312T000000
-DTEND;TZID=Europe/Berlin:20270315T000000
-LOCATION:Supercars: Symmons Plains / Tasmanien\, Symmons Plains
-SUMMARY:Supercars: Symmons Plains / Tasmanien
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:08de13e6b81896e89acf493bdf7361d2
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
-DTSTART;TZID=Europe/Berlin:20270313T000000
-DTEND;TZID=Europe/Berlin:20270315T000000
-LOCATION:NASCAR Cup: Phoenix / Arizona\, Phoenix
-SUMMARY:NASCAR Cup: Phoenix / Arizona
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:e207b864e137cbcc63d064671acecee7
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
- total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
- /www.motorsport-total.com/super-formula/news
-DTSTART;TZID=Europe/Berlin:20270313T000000
-DTEND;TZID=Europe/Berlin:20270315T000000
-LOCATION:Super Formula: Suzuka / Japan\, Suzuka
-SUMMARY:Super Formula: Suzuka / Japan
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:e166b6678c31fe3beaa9ae49099ce18b
-DTSTAMP:20261231T231035Z
+UID:86c6b982c6d13b74db4eb6abb2ed1f12
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -601,8 +544,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:4d2691b071a578896a0a40e5af56e0d8
-DTSTAMP:20261231T231035Z
+UID:74af5d99aff68d25c2ff8d413a83cd6e
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -621,8 +564,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:9ebc0e97da8e0e5083fea7203f194d2b
-DTSTAMP:20261231T231035Z
+UID:0adab8b382d5d66ddea748bd14ea97b0
+DTSTAMP:20270101T231042Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -640,8 +583,65 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:6d4a30462ee2fbb43674eadbaf46bc9d
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
+ rsport-total.com/v8-supercars/news
+DTSTART;TZID=Europe/Berlin:20270312T000000
+DTEND;TZID=Europe/Berlin:20270315T000000
+LOCATION:Supercars: Symmons Plains / Tasmanien\, Symmons Plains
+SUMMARY:Supercars: Symmons Plains / Tasmanien
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:d6acae2aac5dcea31b44e51cd4a5abbb
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20270313T000000
+DTEND;TZID=Europe/Berlin:20270315T000000
+LOCATION:NASCAR Cup: Phoenix / Arizona\, Phoenix
+SUMMARY:NASCAR Cup: Phoenix / Arizona
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:4499d9b04cafd0c81cd1c46429257061
+DTSTAMP:20270101T231042Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
+ total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
+ /www.motorsport-total.com/super-formula/news
+DTSTART;TZID=Europe/Berlin:20270313T000000
+DTEND;TZID=Europe/Berlin:20270315T000000
+LOCATION:Super Formula: Suzuka / Japan\, Suzuka
+SUMMARY:Super Formula: Suzuka / Japan
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:6739f5a8a41024944c4229315b4b4707
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -660,7 +660,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:47b6e2da47127c8e0dd89c9f5487f5c4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -679,7 +679,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:84ecf96801d289856f4dd927857e9594
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -698,7 +698,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:69f581eb30240eea075db7daaef77413
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -716,28 +716,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:7820c81a9f3671326d2c46c0bd0bdf35
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
- //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
- \nMehr Nürburgring-Langstrecken-Serie-Infos\nhttps://www.motorsport-total.
- com/nuerburgring-langstrecken-serie/news
-DTSTART;TZID=Europe/Berlin:20270320T000000
-DTEND;TZID=Europe/Berlin:20270321T000000
-LOCATION:Nürburgring-Langstrecken-Serie: NLS1 / Nürburg\, Nürburgring
-SUMMARY:Nürburgring-Langstrecken-Serie: NLS1 / Nürburg
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:e42bb4f3f14e746bfdf3a1d46079a978
-DTSTAMP:20261231T231035Z
+UID:ef1a4775da72f0d56b41287dc675d20f
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -755,8 +735,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c31d48cf69b2f8fe116b984d16a03926
-DTSTAMP:20261231T231035Z
+UID:d8943809ca405280007d2054e6e3df56
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -776,16 +756,17 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:6381971f5bd054480da1a6fed9eee86e
-DTSTAMP:20261231T231035Z
+UID:9cd35d6c7ff8da52ebc0a531f3965130
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
+DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
+ //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
+ \nMehr Nürburgring-Langstrecken-Serie-Infos\nhttps://www.motorsport-total.
+ com/nuerburgring-langstrecken-serie/news
 DTSTART;TZID=Europe/Berlin:20270320T000000
-DTEND;TZID=Europe/Berlin:20270322T000000
-LOCATION:NASCAR Cup: Las Vegas / Nevada\, Las Vegas
-SUMMARY:NASCAR Cup: Las Vegas / Nevada
+DTEND;TZID=Europe/Berlin:20270321T000000
+LOCATION:Nürburgring-Langstrecken-Serie: NLS1 / Nürburg\, Nürburgring
+SUMMARY:Nürburgring-Langstrecken-Serie: NLS1 / Nürburg
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-IMPORTANCE:TRUE
@@ -795,65 +776,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:72c8e4a466145d4963aed13622975df1
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
- otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
- otorsport-total.com/superbike/news
-DTSTART;TZID=Europe/Berlin:20270319T000000
-DTEND;TZID=Europe/Berlin:20270322T000000
-LOCATION:Superbike-WM: Algarve / Portimao\, Portimao
-SUMMARY:Superbike-WM: Algarve / Portimao
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:4f8502cbc1d414733cd1e96b9ca4fb80
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
- -total.com/formel-2/news
-DTSTART;TZID=Europe/Berlin:20270319T000000
-DTEND;TZID=Europe/Berlin:20270322T000000
-LOCATION:Formel 2: Saudi-Arabien / Dschidda\, Dschidda
-SUMMARY:Formel 2: Saudi-Arabien / Dschidda
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:bf9efa69dcc6803cbd5bfbb9e032a4a5
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
- -total.com/formel-3/news
-DTSTART;TZID=Europe/Berlin:20270319T000000
-DTEND;TZID=Europe/Berlin:20270322T000000
-LOCATION:Formel 3: Saudi-Arabien / Dschidda\, Dschidda
-SUMMARY:Formel 3: Saudi-Arabien / Dschidda
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:b4fae7058af258e0fde9859bac90475b
-DTSTAMP:20261231T231035Z
+UID:60ee7b7c3a324c149cd7b272090c5fbe
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
  al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
@@ -871,8 +795,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:23e6be0a8359fa2a8d4c9d94983558bd
-DTSTAMP:20261231T231035Z
+UID:979a352781a0a1aca0c8ad9152685d1e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -890,8 +814,84 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:29e40c1339676bcdd8c8ca07667eb248
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20270320T000000
+DTEND;TZID=Europe/Berlin:20270322T000000
+LOCATION:NASCAR Cup: Las Vegas / Nevada\, Las Vegas
+SUMMARY:NASCAR Cup: Las Vegas / Nevada
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:a6405256fc4eb96cd65c1df61666284c
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
+ otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
+ otorsport-total.com/superbike/news
+DTSTART;TZID=Europe/Berlin:20270319T000000
+DTEND;TZID=Europe/Berlin:20270322T000000
+LOCATION:Superbike-WM: Algarve / Portimao\, Portimao
+SUMMARY:Superbike-WM: Algarve / Portimao
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:d460eb93ed9a40d48bfce8a3ab6d4050
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
+ -total.com/formel-2/news
+DTSTART;TZID=Europe/Berlin:20270319T000000
+DTEND;TZID=Europe/Berlin:20270322T000000
+LOCATION:Formel 2: Saudi-Arabien / Dschidda\, Dschidda
+SUMMARY:Formel 2: Saudi-Arabien / Dschidda
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd451fa741b7ed0707b72963c379b54
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
+ -total.com/formel-3/news
+DTSTART;TZID=Europe/Berlin:20270319T000000
+DTEND;TZID=Europe/Berlin:20270322T000000
+LOCATION:Formel 3: Saudi-Arabien / Dschidda\, Dschidda
+SUMMARY:Formel 3: Saudi-Arabien / Dschidda
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:d7f4b14f72b52d724c63c5d5365ec211
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -910,7 +910,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5d57d730995f4b7e9c7ad82b7aee8198
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -929,7 +929,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5579c22709b59147d8b551e4888db649
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -948,7 +948,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:6794517a0a975fab60d0ef4bfe02f562
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -966,8 +966,65 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:b803eb69c5b6b9d1d5b6a418d69e217a
-DTSTAMP:20261231T231035Z
+UID:fd3e7a3f5e6fb9ab0ff7dc2d5a85ce1f
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
+ otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
+ otorsport-total.com/superbike/news
+DTSTART;TZID=Europe/Berlin:20270402T000000
+DTEND;TZID=Europe/Berlin:20270405T000000
+LOCATION:Superbike-WM: Spanien / Valencia\, Valencia
+SUMMARY:Superbike-WM: Spanien / Valencia
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:180d1886142bddaebb96afe93a9f0e54
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
+ -total.com/formel-2/news
+DTSTART;TZID=Europe/Berlin:20270402T000000
+DTEND;TZID=Europe/Berlin:20270405T000000
+LOCATION:Formel 2: Australien / Melbourne\, Melbourne
+SUMMARY:Formel 2: Australien / Melbourne
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:aa48fa3e3695b96333fb9b42731b8cc8
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
+ -total.com/formel-3/news
+DTSTART;TZID=Europe/Berlin:20270402T000000
+DTEND;TZID=Europe/Berlin:20270405T000000
+LOCATION:Formel 3: Australien / Melbourne\, Melbourne
+SUMMARY:Formel 3: Australien / Melbourne
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:a774f4b5ead6b8fc04abb3785303ef8d
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -985,8 +1042,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:d2ae59db30ffd52c58de4fb886721758
-DTSTAMP:20261231T231035Z
+UID:672a992253a5545c087030dd73cfa8a1
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -1004,8 +1061,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:f49ae859358302a6d193b02e21c14265
-DTSTAMP:20261231T231035Z
+UID:5e41f81b143075638480e3ca35065bae
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
  t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
@@ -1024,8 +1081,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:40c37f967461c30ea5ba809aa931ea39
-DTSTAMP:20261231T231035Z
+UID:59bfc8e9439066cbbf19e0abd2297572
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -1043,65 +1100,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:1de659549a8fe8ffecc1dba1fcd72c39
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
- otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
- otorsport-total.com/superbike/news
-DTSTART;TZID=Europe/Berlin:20270402T000000
-DTEND;TZID=Europe/Berlin:20270405T000000
-LOCATION:Superbike-WM: Spanien / Valencia\, Valencia
-SUMMARY:Superbike-WM: Spanien / Valencia
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:14151f1d14869dd2ba8762618ce276e7
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
- -total.com/formel-2/news
-DTSTART;TZID=Europe/Berlin:20270402T000000
-DTEND;TZID=Europe/Berlin:20270405T000000
-LOCATION:Formel 2: Australien / Melbourne\, Melbourne
-SUMMARY:Formel 2: Australien / Melbourne
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:35c4b9051bf8c5d5e090ea8736e2845a
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
- -total.com/formel-3/news
-DTSTART;TZID=Europe/Berlin:20270402T000000
-DTEND;TZID=Europe/Berlin:20270405T000000
-LOCATION:Formel 3: Australien / Melbourne\, Melbourne
-SUMMARY:Formel 3: Australien / Melbourne
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
 UID:0414773293a3ac76bf6a60ce1a7ea86f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -1120,7 +1120,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d9a7cd7d1adb3c407fa693725485d9ac
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -1139,7 +1139,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:9e199d50b84633cb29d8fab2d9186297
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -1158,7 +1158,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d000033542bca761716f60df6e5ff555
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -1177,7 +1177,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:94279e78e8f3ee5be312056e2a2bbcfa
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -1196,7 +1196,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:6d628f9601d6f31f3ceb6bf222a3564b
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -1214,27 +1214,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:f19a85b1ff206f6d01b2d4a337df751e
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
- l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
- tal.com/wrc/news
-DTSTART;TZID=Europe/Berlin:20270408T000000
-DTEND;TZID=Europe/Berlin:20270412T000000
-LOCATION:Rallye-WM: Kroatien / Rijeka\, Rallye Kroatien
-SUMMARY:Rallye-WM: Kroatien / Rijeka
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:34ffd7cf8bdd8e4078bae16d44521da6
-DTSTAMP:20261231T231035Z
+UID:1a671146085e4dbf31399fbb8c068e5e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -1252,8 +1233,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:28406c37d04e8b317b39e624fe70c480
-DTSTAMP:20261231T231035Z
+UID:5927f94d8241c74fe272cbcccc4b2d50
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -1271,8 +1252,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:52c1110db351f14c7081c5be5da2e6f8
-DTSTAMP:20261231T231035Z
+UID:fe1319d580bb958ffcf759995734b425
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -1290,8 +1271,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:d6751c534158f29703dd5c2165edefbd
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
+ tal.com/wrc/news
+DTSTART;TZID=Europe/Berlin:20270408T000000
+DTEND;TZID=Europe/Berlin:20270412T000000
+LOCATION:Rallye-WM: Kroatien / Rijeka\, Rallye Kroatien
+SUMMARY:Rallye-WM: Kroatien / Rijeka
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:9949e1b017cbb0f50b656c2ba35abd60
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -1310,7 +1310,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:97273a141e9d70ea71ca45a8228f245f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -1329,7 +1329,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:561ca2ec09f154594ab4bd3bd288a5f4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -1348,7 +1348,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:63b7f554ef3dbab1720d123bd702b562
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -1367,7 +1367,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:bb3be2e21e873df6f0dbfa0bf7d364ca
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -1385,8 +1385,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:199c39502e032cbae6078e9784d23766
-DTSTAMP:20261231T231035Z
+UID:52e446aea60dcb9c7463878e447e2730
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
+ -total.com/formel-e/news
+DTSTART;TZID=Europe/Berlin:20270417T000000
+DTEND;TZID=Europe/Berlin:20270418T000000
+LOCATION:Formel E: Saudi-Arabien / Dschidda 2\, Dschidda
+SUMMARY:Formel E: Saudi-Arabien / Dschidda 2
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:e2fdb0ea0ff496b1015778d72012bae0
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -1404,8 +1423,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ad117b47e039755c20b9c382610fe176
-DTSTAMP:20261231T231035Z
+UID:8ee3a3382c46f3bca471b55fc606799e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -1424,16 +1443,16 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5d9c11523a2474e676d9df812cc6caf1
-DTSTAMP:20261231T231035Z
+UID:30522bdac85b3c3329f00aa2312850e9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
-DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
- -total.com/formel-e/news
-DTSTART;TZID=Europe/Berlin:20270417T000000
-DTEND;TZID=Europe/Berlin:20270418T000000
-LOCATION:Formel E: Saudi-Arabien / Dschidda 2\, Dschidda
-SUMMARY:Formel E: Saudi-Arabien / Dschidda 2
+DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
+ rsport-total.com/f1-academy/news
+DTSTART;TZID=Europe/Berlin:20270416T000000
+DTEND;TZID=Europe/Berlin:20270419T000000
+LOCATION:F1-Academy: China / Shanghai\, Shanghai
+SUMMARY:F1-Academy: China / Shanghai
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-IMPORTANCE:TRUE
@@ -1443,8 +1462,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:8d9d591b69715ec48eeda3ae734f86e9
-DTSTAMP:20261231T231035Z
+UID:d9b1506144355aaac1982213ab16a2d7
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -1463,8 +1482,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:d2aeb239ff49f807d6e4bf54b3210de4
-DTSTAMP:20261231T231035Z
+UID:5ebee0ef5b5b6daf34cae584e65ec0cc
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -1482,8 +1501,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5e2598b64c66522f0c1f676958171e48
-DTSTAMP:20261231T231035Z
+UID:b8c4720e177b06cd15224243878de56a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -1501,8 +1520,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:1a61b6b5f8ae6c483ef6939f14ca978a
-DTSTAMP:20261231T231035Z
+UID:25bd75d28c00e4fb7dc7a432e8e6ae30
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -1520,27 +1539,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:70a0592a6f8c39c6edfede4d03cc4d06
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
- al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
- rsport-total.com/f1-academy/news
-DTSTART;TZID=Europe/Berlin:20270416T000000
-DTEND;TZID=Europe/Berlin:20270419T000000
-LOCATION:F1-Academy: China / Shanghai\, Shanghai
-SUMMARY:F1-Academy: China / Shanghai
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
 UID:b64f3d10e30be3e26d5b1c6034c01c74
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -1559,7 +1559,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d1a62155c895ca4dec764989516b92a4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -1578,7 +1578,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a4027578a15ea3e6453a54b849c686
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -1597,65 +1597,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:317646982e5790338f5ad632b47d777d
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
- sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
- Cup-Infos\nhttps://www.motorsport-total.com/porsche-carrera-cup/news
-DTSTART;TZID=Europe/Berlin:20270423T000000
-DTEND;TZID=Europe/Berlin:20270426T000000
-LOCATION:Porsche-Carrera-Cup: Spielberg / Österreich\, Spielberg
-SUMMARY:Porsche-Carrera-Cup: Spielberg / Österreich
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:e328bf1845a11e18970a5ad17e29f203
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
- l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
- tal.com/erc/news
-DTSTART;TZID=Europe/Berlin:20270423T000000
-DTEND;TZID=Europe/Berlin:20270426T000000
-LOCATION:Rallye-EM: Spanien / Sierra Morena\, Rallye Sierra Morena
-SUMMARY:Rallye-EM: Spanien / Sierra Morena
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:329aec7d38a5939084c1856bf62cafbc
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
-DTSTART;TZID=Europe/Berlin:20270424T000000
-DTEND;TZID=Europe/Berlin:20270426T000000
-LOCATION:NASCAR Cup: Talladega / Alabama\, Talladega
-SUMMARY:NASCAR Cup: Talladega / Alabama
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:3a451f413e93c79f101427c629ed43a0
-DTSTAMP:20261231T231035Z
+UID:e079db2c5f4aa4a2b2ddf0d0ff1d8004
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -1673,8 +1616,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:0002352c5c53d75db56471cac0168b93
-DTSTAMP:20261231T231035Z
+UID:aa91675d77ce5bc9a3f2f08d4de86700
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -1692,8 +1635,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:3f673f553936835be30e4533f571bc80
-DTSTAMP:20261231T231035Z
+UID:1a8fec445e4ec9ffa6535740ad3822cc
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
  t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
@@ -1711,8 +1654,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:73a6b270d6a25b7af69b46b0331ab89c
-DTSTAMP:20261231T231035Z
+UID:95f30dc75f2eb9722993bf3ddecaf437
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -1730,8 +1673,65 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:104b2ee7f1c0af5939b7fe86b789e81b
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
+ sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
+ Cup-Infos\nhttps://www.motorsport-total.com/porsche-carrera-cup/news
+DTSTART;TZID=Europe/Berlin:20270423T000000
+DTEND;TZID=Europe/Berlin:20270426T000000
+LOCATION:Porsche-Carrera-Cup: Spielberg / Österreich\, Spielberg
+SUMMARY:Porsche-Carrera-Cup: Spielberg / Österreich
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:5b528ff02859bcdbed581cf2817f07a9
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
+ tal.com/erc/news
+DTSTART;TZID=Europe/Berlin:20270423T000000
+DTEND;TZID=Europe/Berlin:20270426T000000
+LOCATION:Rallye-EM: Spanien / Sierra Morena\, Rallye Sierra Morena
+SUMMARY:Rallye-EM: Spanien / Sierra Morena
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:83fb04d733be87223df2648052b914f7
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20270424T000000
+DTEND;TZID=Europe/Berlin:20270426T000000
+LOCATION:NASCAR Cup: Talladega / Alabama\, Talladega
+SUMMARY:NASCAR Cup: Talladega / Alabama
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:a427af687660f11c98c78af263215ae5
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -1750,7 +1750,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:797ff7f3ffafe3b0d0f0f857324532d7
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -1769,7 +1769,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:3db87c5b20c042984fdd75e95cc294a4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -1788,7 +1788,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:6898552a838271ceaec7962708967414
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -1806,105 +1806,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:8437f24dea6364a99eab1a777e46121a
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
- port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
- -Infos\nhttps://www.motorsport-total.com/gt-world-challenge/news
-DTSTART;TZID=Europe/Berlin:20270501T000000
-DTEND;TZID=Europe/Berlin:20270503T000000
-LOCATION:GT-World-Challenge: Brands Hatch (Sprint) / Großbritannien\, Brand
- s Hatch
-SUMMARY:GT-World-Challenge: Brands Hatch (Sprint) / Großbritannien
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:9c9d64e86ace13786479e9195dd28026
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
-DTSTART;TZID=Europe/Berlin:20270501T000000
-DTEND;TZID=Europe/Berlin:20270503T000000
-LOCATION:NASCAR Cup: Fort Worth / Texas\, Fort Worth
-SUMMARY:NASCAR Cup: Fort Worth / Texas
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:f5cca4ac5a8796d701f676ef55820886
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
- t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
- ing-Infos\nhttps://www.motorsport-total.com/24-stunden-vom-nuerburgring/ne
- ws
-DTSTART;TZID=Europe/Berlin:20270430T000000
-DTEND;TZID=Europe/Berlin:20270503T000000
-LOCATION:24h Nürburgring: 24h-Qualifiers\, Nürburgring
-SUMMARY:24h Nürburgring: 24h-Qualifiers
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:22eb2e0d4b0633166bbab391cb1e5ebd
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
- -total.com/formel-e/news
-DTSTART;TZID=Europe/Berlin:20270502T000000
-DTEND;TZID=Europe/Berlin:20270503T000000
-LOCATION:Formel E: Monaco / Monte Carlo 2\, Monte Carlo
-SUMMARY:Formel E: Monaco / Monte Carlo 2
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:e6a96545fc22cb6efefbca5f4982e7a7
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
- /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
- msa/news
-DTSTART;TZID=Europe/Berlin:20270430T000000
-DTEND;TZID=Europe/Berlin:20270503T000000
-LOCATION:IMSA: Laguna Seca / Kalifornien\, Laguna Seca
-SUMMARY:IMSA: Laguna Seca / Kalifornien
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:5b7bf244c0bbd6e7be36b4a5a414d956
-DTSTAMP:20261231T231035Z
+UID:b01fdbb0446a1c1fb4261d1051268c56
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -1924,8 +1827,105 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:d1089f6484c02328c97e3c1c54603cdc
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
+ port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
+ -Infos\nhttps://www.motorsport-total.com/gt-world-challenge/news
+DTSTART;TZID=Europe/Berlin:20270501T000000
+DTEND;TZID=Europe/Berlin:20270503T000000
+LOCATION:GT-World-Challenge: Brands Hatch (Sprint) / Großbritannien\, Brand
+ s Hatch
+SUMMARY:GT-World-Challenge: Brands Hatch (Sprint) / Großbritannien
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:0b84aaf8b0988f49bdb12c175f7583f2
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20270501T000000
+DTEND;TZID=Europe/Berlin:20270503T000000
+LOCATION:NASCAR Cup: Fort Worth / Texas\, Fort Worth
+SUMMARY:NASCAR Cup: Fort Worth / Texas
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9f07c1ac2777824d257375a264d6ad
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
+ t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
+ ing-Infos\nhttps://www.motorsport-total.com/24-stunden-vom-nuerburgring/ne
+ ws
+DTSTART;TZID=Europe/Berlin:20270430T000000
+DTEND;TZID=Europe/Berlin:20270503T000000
+LOCATION:24h Nürburgring: 24h-Qualifiers\, Nürburgring
+SUMMARY:24h Nürburgring: 24h-Qualifiers
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:f9eafaf482c36e06852347b939a70cd4
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
+ -total.com/formel-e/news
+DTSTART;TZID=Europe/Berlin:20270502T000000
+DTEND;TZID=Europe/Berlin:20270503T000000
+LOCATION:Formel E: Monaco / Monte Carlo 2\, Monte Carlo
+SUMMARY:Formel E: Monaco / Monte Carlo 2
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce1d959735fe629827fd89f0ba281be
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
+ /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
+ msa/news
+DTSTART;TZID=Europe/Berlin:20270430T000000
+DTEND;TZID=Europe/Berlin:20270503T000000
+LOCATION:IMSA: Laguna Seca / Kalifornien\, Laguna Seca
+SUMMARY:IMSA: Laguna Seca / Kalifornien
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:c38db731c802ccb7e8023bf1431e7e25
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -1944,7 +1944,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:da4164f571ddd764e34f705d44a11a31
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -1962,8 +1962,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:99219ea3cb3b92d51e4be729fc91a808
-DTSTAMP:20261231T231035Z
+UID:4b843f04c39d018e33a0b5b19b7e500a
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
+ -total.com/formel-e/news
+DTSTART;TZID=Europe/Berlin:20270507T000000
+DTEND;TZID=Europe/Berlin:20270509T000000
+LOCATION:Formel E: Deutschland / Berlin 1\, Berlin
+SUMMARY:Formel E: Deutschland / Berlin 1
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:4cb32a4eaf18bcd9ef6c3a7c0afc51d9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
  /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
@@ -1982,27 +2001,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:10e0f12a46922999b958f8558c66c488
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
- -total.com/formel-e/news
-DTSTART;TZID=Europe/Berlin:20270507T000000
-DTEND;TZID=Europe/Berlin:20270509T000000
-LOCATION:Formel E: Deutschland / Berlin 1\, Berlin
-SUMMARY:Formel E: Deutschland / Berlin 1
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
 UID:8587176c6977cc2560a4f1162b81aa55
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -2020,84 +2020,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:e9a3a0facbdc17df8bb5f8c1f30b0f0c
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
- l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
- rsport-total.com/v8-supercars/news
-DTSTART;TZID=Europe/Berlin:20270507T000000
-DTEND;TZID=Europe/Berlin:20270510T000000
-LOCATION:Supercars: Christchurch / Neuseeland\, Christchurch
-SUMMARY:Supercars: Christchurch / Neuseeland
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:bbbdcd738c5de0f627c7e93b1e23f49f
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
- dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
- news
-DTSTART;TZID=Europe/Berlin:20270507T000000
-DTEND;TZID=Europe/Berlin:20270510T000000
-LOCATION:DTM: Oschersleben / Deutschland\, Oschersleben
-SUMMARY:DTM: Oschersleben / Deutschland
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:3d07fdff8c4b1bac3b7e35b8d6cbb435
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
-DTSTART;TZID=Europe/Berlin:20270508T000000
-DTEND;TZID=Europe/Berlin:20270510T000000
-LOCATION:NASCAR Cup: Kansas City / Kansas\, Kansas City
-SUMMARY:NASCAR Cup: Kansas City / Kansas
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:f46f151b58ae379160f1346aadd8e2b7
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
- -total.com/formel-e/news
-DTSTART;TZID=Europe/Berlin:20270509T000000
-DTEND;TZID=Europe/Berlin:20270510T000000
-LOCATION:Formel E: Deutschland / Berlin 2\, Berlin
-SUMMARY:Formel E: Deutschland / Berlin 2
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:c6340c5dcb8e62842bb1f0fec9099a4d
-DTSTAMP:20261231T231035Z
+UID:59e04541b65baf9afbf8d28773b826fa
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -2115,8 +2039,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:1877d454c752d54c3d9686151595f59d
-DTSTAMP:20261231T231035Z
+UID:642869bea13e0eefc00312b146cbfb4e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -2134,8 +2058,84 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:9cc4c61b3d982a9a6f4477b461aa3d29
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
+ rsport-total.com/v8-supercars/news
+DTSTART;TZID=Europe/Berlin:20270507T000000
+DTEND;TZID=Europe/Berlin:20270510T000000
+LOCATION:Supercars: Christchurch / Neuseeland\, Christchurch
+SUMMARY:Supercars: Christchurch / Neuseeland
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9900976bfc963faf2843263eaa2b7e
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
+ dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
+ news
+DTSTART;TZID=Europe/Berlin:20270507T000000
+DTEND;TZID=Europe/Berlin:20270510T000000
+LOCATION:DTM: Oschersleben / Deutschland\, Oschersleben
+SUMMARY:DTM: Oschersleben / Deutschland
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0cae540f9eeeaf4830019bd17a1e47
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20270508T000000
+DTEND;TZID=Europe/Berlin:20270510T000000
+LOCATION:NASCAR Cup: Kansas City / Kansas\, Kansas City
+SUMMARY:NASCAR Cup: Kansas City / Kansas
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:6f883dc96193ad63b75bc526a7931a46
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
+ -total.com/formel-e/news
+DTSTART;TZID=Europe/Berlin:20270509T000000
+DTEND;TZID=Europe/Berlin:20270510T000000
+LOCATION:Formel E: Deutschland / Berlin 2\, Berlin
+SUMMARY:Formel E: Deutschland / Berlin 2
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:6d00854661f70e05321d89b72905cbb2
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -2154,7 +2154,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:01cff15e42426cc7ce5381dbbca5d0ad
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -2173,7 +2173,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:dcdf0d6d87e603dbe8d6616e4f320afc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -2192,7 +2192,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:aa359e6049189e2ab0df2bc57e6f303c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -2211,7 +2211,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0f0e07209e31155b1d26e3a247dce541
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -2229,27 +2229,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ab049a349b4429534f22b520050cc568
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
- l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
- rsport-total.com/v8-supercars/news
-DTSTART;TZID=Europe/Berlin:20270514T000000
-DTEND;TZID=Europe/Berlin:20270517T000000
-LOCATION:Supercars: Taupo / Neuseeland\, Taupo
-SUMMARY:Supercars: Taupo / Neuseeland
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:316d3bf322b98db9fe044bd323a3a579
-DTSTAMP:20261231T231035Z
+UID:02757a50d61ff4046fd0ddec804d95f7
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -2267,8 +2248,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c9cf6145a120c8d1c1791e6bc83aedbf
-DTSTAMP:20261231T231035Z
+UID:3e263ef6240306a50c916f03c3d7bf28
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -2286,8 +2267,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:0f31476081b212e62ef37b9e301022a4
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
+ rsport-total.com/v8-supercars/news
+DTSTART;TZID=Europe/Berlin:20270514T000000
+DTEND;TZID=Europe/Berlin:20270517T000000
+LOCATION:Supercars: Taupo / Neuseeland\, Taupo
+SUMMARY:Supercars: Taupo / Neuseeland
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:9051fddf9b23fa8ddb24b17cae62693c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -2306,7 +2306,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5b0bbf5451efb3770efe28fe9544a226
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -2325,7 +2325,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:46fb0bfe3880ab62aecc46639e04d762
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -2343,27 +2343,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:9700caa12bed2485ec876d7ca2f3f217
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
- al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
- rsport-total.com/f1-academy/news
-DTSTART;TZID=Europe/Berlin:20270521T000000
-DTEND;TZID=Europe/Berlin:20270524T000000
-LOCATION:F1-Academy: Kanada / Montreal\, Montreal
-SUMMARY:F1-Academy: Kanada / Montreal
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:afa9e06aca2dc191a36838ff8078cb41
-DTSTAMP:20261231T231035Z
+UID:7c158f4144954c972238c5893aa3e694
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -2381,8 +2362,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:03ff5ad2b6cf47e61e79173bb0af45e2
-DTSTAMP:20261231T231035Z
+UID:a2f61495eb1654db3ab51351703625f5
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -2400,8 +2381,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:d25032b4e71ecbb96c2b3673371b8779
-DTSTAMP:20261231T231035Z
+UID:9d132a3875d1093267f1516409d2a9d5
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -2419,8 +2400,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c23f30d32fa5b98aeab5f8f23a78883e
-DTSTAMP:20261231T231035Z
+UID:55886978faffc4abf50e8149aea8e20b
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -2438,8 +2419,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ae1792c04e71e05d965ed5d90265b216
-DTSTAMP:20261231T231035Z
+UID:5ef4328a118450035bf06d762abb203a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -2457,8 +2438,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:67a5e8951a665f4573dcebf8273397ef
-DTSTAMP:20261231T231035Z
+UID:25d5da8935f10be663996d9b9427936d
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -2476,8 +2457,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:8fa79a757c574024a84e0a1d838d2a2f
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
+ rsport-total.com/f1-academy/news
+DTSTART;TZID=Europe/Berlin:20270521T000000
+DTEND;TZID=Europe/Berlin:20270524T000000
+LOCATION:F1-Academy: Kanada / Montreal\, Montreal
+SUMMARY:F1-Academy: Kanada / Montreal
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:4e76b12e083ad6fdc6883bdc7991b721
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -2496,7 +2496,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ebdca831513c54e30e5bb77b42f757db
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -2515,7 +2515,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d94332f26e21c3ddb6b020cd0397867b
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -2534,7 +2534,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a9332cfbd61ae7f16639e0fd6dbcbf
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
  t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
@@ -2554,7 +2554,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:3a110696c3fbfb2c1b48675145b88689
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -2573,7 +2573,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:42c46ef3a12a3141239b3cb7c755fe6d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
  /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
@@ -2594,7 +2594,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2299125bfd0245f45998e533243285b4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -2613,7 +2613,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:39d0ae42627fd8e6a01c09780c492268
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -2632,7 +2632,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebcfeb3241c6623fb92a148298c0815
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -2651,7 +2651,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:da494920a5eb06444176ee8ff05b5e12
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -2670,7 +2670,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd755b6d7dbc55cc3ece66d5d3d8aaa9
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -2689,7 +2689,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb834994299422a0d88a53d29446903
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -2707,27 +2707,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:83a70eb703fe0992a3e8e5a2f02d6951
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
- l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
- tal.com/wrc/news
-DTSTART;TZID=Europe/Berlin:20270603T000000
-DTEND;TZID=Europe/Berlin:20270607T000000
-LOCATION:Rallye-WM: Japan / Nagoya\, Rallye Japan
-SUMMARY:Rallye-WM: Japan / Nagoya
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:1fb82996bcec63561134a35f06062142
-DTSTAMP:20261231T231035Z
+UID:404995d8f0942c870efa3fbe43034de9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -2745,8 +2726,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:00a17f92054c32fa6fbb940ee9bbf701
-DTSTAMP:20261231T231035Z
+UID:1e5e24e9451cbee566b356ac6de6b497
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -2764,8 +2745,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:3287b8ec2647b7efdf23c6fad5bf95f6
-DTSTAMP:20261231T231035Z
+UID:9278dc4b321948a3f843edd99aea1c3e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -2783,8 +2764,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:aa6e11498bb3fd2eb59e95df9a357fd8
-DTSTAMP:20261231T231035Z
+UID:f245b74d88d270b073698e484f737da6
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -2802,8 +2783,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:8bcd3fa01c195557f61a5de50898d721
-DTSTAMP:20261231T231035Z
+UID:c291c20d1632244fbdf8b70e67a68de7
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -2821,8 +2802,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:a98050f2d38bd0fa92cbf6daac895117
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
+ tal.com/wrc/news
+DTSTART;TZID=Europe/Berlin:20270603T000000
+DTEND;TZID=Europe/Berlin:20270607T000000
+LOCATION:Rallye-WM: Japan / Nagoya\, Rallye Japan
+SUMMARY:Rallye-WM: Japan / Nagoya
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:aa638ccf011109dec904e2885a455f4b
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -2841,7 +2841,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:db79743b072aa5f5767c569b2fec7ca0
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -2860,7 +2860,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7770e294ef777fd942f9139fe383fd5c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -2879,7 +2879,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:cbb37a0e560fe3bdedf0087d94ee7ce3
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -2898,7 +2898,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2e5c771c974c01ff3365e5d843255efd
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -2917,7 +2917,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f17d3ad657aa320b0feeee6a77ec6fab
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -2936,7 +2936,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d7386f6a5f109ebcb8ac37430ea9d3dd
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -2955,7 +2955,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7050c8e4f7a9e135fa3e6415c2dbeaf6
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 24h Le Mans-Events im Überblick\nhttps://www.motorsport-to
  tal.com/24-stunden-von-le-mans/termin-kalender\nMehr 24h Le Mans-Infos\nht
@@ -2974,7 +2974,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:37acbc4364686ad150b7113d1b0e8cdb
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -2993,7 +2993,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0ca10758a8616609a95c2028e030d530
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3012,7 +3012,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:eec9ad5dbb855edefdb9a67d1a26d79d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -3031,7 +3031,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b8ef47eaacf4553747e2d15dd6cfc874
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3049,27 +3049,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:3fdcb64f4bb1052f9f7e842ade247d73
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
- otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
- otorsport-total.com/superbike/news
-DTSTART;TZID=Europe/Berlin:20270618T000000
-DTEND;TZID=Europe/Berlin:20270621T000000
-LOCATION:Superbike-WM: Emilia-Romagna / Misano\, Misano
-SUMMARY:Superbike-WM: Emilia-Romagna / Misano
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:2f27c080d75a29940e93ddce9f71cd48
-DTSTAMP:20261231T231035Z
+UID:97dfb3b85715aab7d6739a0ae58ff5d0
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
  t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
@@ -3087,8 +3068,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:2c6d255e560d168a98c505903d9f2115
-DTSTAMP:20261231T231035Z
+UID:3647647b7f82cce911d6cddcb5705e4e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -3106,8 +3087,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a71ff391c2a9bd3570aa1e5cae3d2fa3
-DTSTAMP:20261231T231035Z
+UID:44dd4311b9b674b0553dad1eddf2518a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -3125,8 +3106,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:7fd909003defe77b4c40a961d724be3b
-DTSTAMP:20261231T231035Z
+UID:7aba138ed82cfc13bfffdfecb6e76ac6
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -3144,8 +3125,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:3a3ee8c93363042dd86dda781c00f0a8
-DTSTAMP:20261231T231035Z
+UID:e98584b9d7462f06ba34c3d51e4a7a04
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -3163,8 +3144,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:1f190945da2ffe606ff34b51f36bfadb
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
+ otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
+ otorsport-total.com/superbike/news
+DTSTART;TZID=Europe/Berlin:20270618T000000
+DTEND;TZID=Europe/Berlin:20270621T000000
+LOCATION:Superbike-WM: Emilia-Romagna / Misano\, Misano
+SUMMARY:Superbike-WM: Emilia-Romagna / Misano
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:e9f1678482a787631b25a87cc7136cc6
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -3183,7 +3183,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a8318c0b72e62c846831fa0b3cc264
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -3202,7 +3202,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d2d40aded1b66f17b14b8f96a38fed
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3221,7 +3221,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ea2a763160602ff061f626d82266c1d1
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -3240,7 +3240,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4333f341d982ffd508478bd99cd8d0
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -3259,7 +3259,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4402afecb43f5c6850d0a466e32fc6fa
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -3278,7 +3278,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:916059ffd44422334ea8df4c424a1bdf
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -3297,7 +3297,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:91835881e3756d6d107a1d335666c903
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3316,7 +3316,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b01f7ddb330ee87c384a960de16a975f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -3335,7 +3335,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ed648b09751b80f331a6771556f45daa
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -3353,8 +3353,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:00039d10bf5b16ca8d68366432625c22
-DTSTAMP:20261231T231035Z
+UID:e282f412c9ff5f19e322833f72dabbe6
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
+ port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
+ -Infos\nhttps://www.motorsport-total.com/gt-world-challenge/news
+DTSTART;TZID=Europe/Berlin:20270624T000000
+DTEND;TZID=Europe/Berlin:20270628T000000
+LOCATION:GT-World-Challenge: 24h Spa / Belgien\, Spa-Francorchamps
+SUMMARY:GT-World-Challenge: 24h Spa / Belgien
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ce139035a9e7d8fcd4d530d870cf21
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
  /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
@@ -3374,27 +3393,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:673dfec00cdec2ce13aa4d1d96dd2bff
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
- port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
- -Infos\nhttps://www.motorsport-total.com/gt-world-challenge/news
-DTSTART;TZID=Europe/Berlin:20270624T000000
-DTEND;TZID=Europe/Berlin:20270628T000000
-LOCATION:GT-World-Challenge: 24h Spa / Belgien\, Spa-Francorchamps
-SUMMARY:GT-World-Challenge: 24h Spa / Belgien
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
 UID:4f5baf4d3fcc100df12d65c25eed9853
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -3413,7 +3413,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:9d0bd9d3888253dc52b02de52477df70
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -3432,7 +3432,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d8dea5dd6853f06a917bf2290cc15101
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -3451,27 +3451,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c99b8007c0f40d3cede092f00f4542b7
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
- -total.com/formel-2/news
-DTSTART;TZID=Europe/Berlin:20270702T000000
-DTEND;TZID=Europe/Berlin:20270705T000000
-LOCATION:Formel 2: Großbritannien / Silverstone\, Silverstone
-SUMMARY:Formel 2: Großbritannien / Silverstone
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:ee10d5c30472a5ca745a36a5f60e56a9
-DTSTAMP:20261231T231035Z
+UID:6cac884e065f43515c7d2f23120ddb64
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -3490,8 +3471,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:0199c9139540178bef9767556da75085
-DTSTAMP:20261231T231035Z
+UID:9f9fc0f8da0396bc443c8d41660e7709
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -3509,8 +3490,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:e601bd654bd0c0a92afd7e93f483ee56
-DTSTAMP:20261231T231035Z
+UID:bc210a75df69f1fc517851a1320edf62
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -3528,8 +3509,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:d976cc7da93364dce6899190d2cea9fc
-DTSTAMP:20261231T231035Z
+UID:8ea5c44d4b58e498f3ff0a0979df4d44
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
  al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
@@ -3547,8 +3528,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:8bac133354d7504227c82d5b8cc5aac6
-DTSTAMP:20261231T231035Z
+UID:cba61d7bb6b4fbc2968c76c770581e0f
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -3566,8 +3547,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ca314ca7c18e4b72a4b8e4103c55a78a
-DTSTAMP:20261231T231035Z
+UID:ab9b571599beb72cc45012b7fa0f2508
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -3585,8 +3566,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:394b25fa05b2e82ed147026d2013ad5d
-DTSTAMP:20261231T231035Z
+UID:19143006a7ff9679b77541266c4b5fa4
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -3604,8 +3585,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:2c55755ba6e8e9e93eeddcb8c14022f4
-DTSTAMP:20261231T231035Z
+UID:40c6a9f5291d867cb943e4714719a6eb
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -3623,8 +3604,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:6e96abd681f8bbd51758373a8aad7e3b
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
+ -total.com/formel-2/news
+DTSTART;TZID=Europe/Berlin:20270702T000000
+DTEND;TZID=Europe/Berlin:20270705T000000
+LOCATION:Formel 2: Großbritannien / Silverstone\, Silverstone
+SUMMARY:Formel 2: Großbritannien / Silverstone
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:54a6b077a929a135d72083598e8ca7fb
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -3643,7 +3643,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e880f528227f197050e78f00b417c6a4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -3662,7 +3662,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:3df7b46ee021bf183e9284bbb0c84fb4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3680,46 +3680,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:dec8a5acb685be75ff7ea9b18325f17a
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
- l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
- tal.com/wrc/news
-DTSTART;TZID=Europe/Berlin:20270708T000000
-DTEND;TZID=Europe/Berlin:20270712T000000
-LOCATION:Rallye-WM: Italien / Rom\, Rallye Rom
-SUMMARY:Rallye-WM: Italien / Rom
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:05d2a9e1c1b595edf74705dedf5d0f37
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
- rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
- \nhttps://www.motorsport-total.com/porsche-supercup/news
-DTSTART;TZID=Europe/Berlin:20270709T000000
-DTEND;TZID=Europe/Berlin:20270712T000000
-LOCATION:Porsche-Supercup: Österreich / Spielberg\, Spielberg
-SUMMARY:Porsche-Supercup: Österreich / Spielberg
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:ca5c5e5a9392fb6130a554528608b697
-DTSTAMP:20261231T231035Z
+UID:da56abd04d2349b0b2efc1a043d06439
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -3737,8 +3699,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:33a79eddfdf9ed59221a86b6caf0555a
-DTSTAMP:20261231T231035Z
+UID:5839756fd108cf4b94dfcd0926579277
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -3756,8 +3718,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:7a09882ad4e1d1fe4a34a3e84056c0de
-DTSTAMP:20261231T231035Z
+UID:388cb0840d891b921ec16ec95627fe9b
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -3775,8 +3737,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a1b9482c1506fc0ed5fd35bd9c526bfa
-DTSTAMP:20261231T231035Z
+UID:72bee82895beeb464db0ee5f8f89de24
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -3794,8 +3756,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:9d3c26be031f5399bf1e2fadbe2fe982
-DTSTAMP:20261231T231035Z
+UID:bb00804cdee092a4e74f07cee6b89b86
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -3813,8 +3775,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:62bf6d53b2b2fcda637ab7b1652ce379
-DTSTAMP:20261231T231035Z
+UID:2c24be7d546f840c8cc61a01d3c670eb
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
  t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
@@ -3833,8 +3795,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c793d0e15fa6c30ba8f5b664bf1f5065
-DTSTAMP:20261231T231035Z
+UID:4ecca0b1273e021f48be252627186f1a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -3852,8 +3814,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5d00002a53d4c96567c614c0a90bef4c
-DTSTAMP:20261231T231035Z
+UID:ca90c9141707ff222883232e0c967e0a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -3871,8 +3833,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:e9d0850f098198a30fdd8a995315574f
-DTSTAMP:20261231T231035Z
+UID:f0cdbb615c1839eb47c478a4f77579ff
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -3890,8 +3852,46 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:9e45bd6b8b8c72b445d7a3fb11aec48f
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
+ l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
+ tal.com/wrc/news
+DTSTART;TZID=Europe/Berlin:20270708T000000
+DTEND;TZID=Europe/Berlin:20270712T000000
+LOCATION:Rallye-WM: Italien / Rom\, Rallye Rom
+SUMMARY:Rallye-WM: Italien / Rom
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:fcac808cc7e84da5e01c660548351167
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
+ rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
+ \nhttps://www.motorsport-total.com/porsche-supercup/news
+DTSTART;TZID=Europe/Berlin:20270709T000000
+DTEND;TZID=Europe/Berlin:20270712T000000
+LOCATION:Porsche-Supercup: Österreich / Spielberg\, Spielberg
+SUMMARY:Porsche-Supercup: Österreich / Spielberg
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:f2a22303b57a87b0be38455b2c615c2c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -3910,7 +3910,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:01f551878cdd648872990bc640950729
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -3929,7 +3929,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:395609f46ba914774f1a610c96ceb8bc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -3948,7 +3948,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:06cae69b73db3a0e1ee971ebfb081737
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -3967,7 +3967,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4487135582c426a3661d5852e19b3cb5
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -3986,7 +3986,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:fec5f24b11ab583967d40926536120f7
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -4005,7 +4005,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:58f69b347b6fd2f5edcbc7c881591600
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4024,7 +4024,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7029d9e3b563881d26b909424e72d76b
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -4043,7 +4043,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:35e7abcb792cac6ded92eae303f63bd8
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -4062,7 +4062,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ba08915092b1becca142cdcf31037c4a
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -4081,7 +4081,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0933e6aa6ba5ca5d4aafac6f7b8d5af8
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -4100,7 +4100,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:8e461c84e0016c346247262b14c2356c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -4119,7 +4119,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:a542ee9b9a835f798a6efd513b74b0ff
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -4138,7 +4138,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5f719c0616f0a9a7ba01cc26d66fe105
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -4157,7 +4157,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0458436b844a4b38cd95bd6f56173bf4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4176,7 +4176,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b3e1380110355efe42b6e54042d91b2f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel E-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-e/termin-kalender\nMehr Formel E-Infos\nhttps://www.motorsport
@@ -4195,7 +4195,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5cdf4d450354f1a752fd16d8a34aa7cc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -4214,7 +4214,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f1b6a96ca55afd218412a62042ac60e5
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -4233,7 +4233,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d844d3c07b47810e6b6b126e252f42b5
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
  al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
@@ -4252,7 +4252,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:dba92e514ce945b7eba9d6394ae9058f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -4271,7 +4271,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:60bb93c03a910491443d2552c2ade898
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -4292,7 +4292,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d35b92bcd894644751161b083ee4ca21
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -4312,7 +4312,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d67fdcce843271c76c7f83758ba465ae
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -4331,7 +4331,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:65a7cab010b405544d735c67a6ae853e
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4350,7 +4350,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:9dbd6e125bdb46cc71cefb97e40ef015
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -4369,7 +4369,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5285df9f76f26c6dde2f7a9700bbbe18
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -4388,7 +4388,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee0de790a51ad9086880b16fd3b7464
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -4407,7 +4407,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7b04a657f1c4f6ea407b1b3bb5917eea
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -4427,27 +4427,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:04c84726a4dc63ceaeed15a73802d612
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
- /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
- msa/news
-DTSTART;TZID=Europe/Berlin:20270805T000000
-DTEND;TZID=Europe/Berlin:20270809T000000
-LOCATION:IMSA: 6h Elkhart Lake / Wisconsin\, Elkhart Lake
-SUMMARY:IMSA: 6h Elkhart Lake / Wisconsin
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:4844f70b56e3cb648dbfc32057bcaa18
-DTSTAMP:20261231T231035Z
+UID:90cf841db9cf349746f747e48a54d2b9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -4465,8 +4446,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:483701775af0591b55a2263ef5f70118
-DTSTAMP:20261231T231035Z
+UID:7c7507267647e1c00f8c01cff8183b01
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -4484,8 +4465,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:4273237a899617cb2a186ab08bae7aa1
-DTSTAMP:20261231T231035Z
+UID:803defa94463e60e78eeedbe4d6df55d
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
  t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
@@ -4503,8 +4484,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:9264994789908773c3d1badba70f7fc6
-DTSTAMP:20261231T231035Z
+UID:d11c2d14dd1258954d4b71069d13cf7a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -4522,8 +4503,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:c9b9afdfa2c02d218c74b6222ee4386e
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
+ /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
+ msa/news
+DTSTART;TZID=Europe/Berlin:20270805T000000
+DTEND;TZID=Europe/Berlin:20270809T000000
+LOCATION:IMSA: 6h Elkhart Lake / Wisconsin\, Elkhart Lake
+SUMMARY:IMSA: 6h Elkhart Lake / Wisconsin
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:552b020e131ca9a161a5d0b6e1fd72fb
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4542,7 +4542,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e017848d4e818dcb240e6d25b6450488
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -4561,7 +4561,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b31007d9b35cabe3474c96483848e051
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -4580,7 +4580,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:236a7fdda9d083c28155f802ef263742
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -4599,7 +4599,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b1bffdcf5c119db102607027daef7441
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -4618,7 +4618,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:8a6847fa636de6fcf089c0d387837364
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -4637,7 +4637,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7a2bf00d0fc2c3692b08f203d2dd23e0
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -4657,7 +4657,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:43d281b9961f31c9099ba649ff7c238d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -4676,7 +4676,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:eacfb4e50c4656ba016707dc6a27e969
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -4696,7 +4696,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:484fea8ed3460981dadb0e68112f3c6d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4715,7 +4715,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:05cdb4ec7797e7aa23a4272b475c4548
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -4735,7 +4735,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:58ccb4f2dfee6f88e0c8995884bf857d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -4754,7 +4754,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:50ad8dac9636bc58434c7a921c0915df
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -4773,7 +4773,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:3890cb21925e64da1004337327aa2fe9
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -4792,7 +4792,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7338d20166e76f3b092da9fddd745cd8
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -4811,7 +4811,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:aab5564e5de00c7a83ea5c0fd5bc9439
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -4830,7 +4830,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:711d35cbdaf129ca1cb7876a51a9d462
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -4849,7 +4849,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ab5ecaf4486b547785b43d4a3b352705
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -4868,7 +4868,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:da3299ad1f35df981b8555c2f5e7551c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -4887,7 +4887,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ec2a30b8d6a9e191cc23ab1c3c484bc8
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -4906,7 +4906,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4853542562230be3d741a364801a3b03
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -4925,7 +4925,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:9de74a90814f74bb19ad6e1ce9ff2945
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -4943,28 +4943,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:7677a0e1bdbd9db13395576c0945f05e
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
- /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
- ehr Intercontinental GT-Challenge-Infos\nhttps://www.motorsport-total.com/
- intercontinental-gt-challenge/news
-DTSTART;TZID=Europe/Berlin:20270903T000000
-DTEND;TZID=Europe/Berlin:20270906T000000
-LOCATION:Intercontinental GT-Challenge: 1000 km Suzuka / Japan\, Suzuka
-SUMMARY:Intercontinental GT-Challenge: 1000 km Suzuka / Japan
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:8dfbf5238f3ffad998172b288395f046
-DTSTAMP:20261231T231035Z
+UID:ebf57e1373249b3e9987fe3792b16b6e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -4982,8 +4962,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:fccb84eb893579f90a6f32fc3e3a7e95
-DTSTAMP:20261231T231035Z
+UID:9f2d2b24cd3342111779bd7174602c65
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -5003,8 +4983,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:80f6f5a72a1d7f32fdb18a1c8dcee12f
-DTSTAMP:20261231T231035Z
+UID:acd402d1cb589a027cda7e1f95e5cca4
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -5022,8 +5002,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:4d042b81e5127b6537e73306b5660eaa
-DTSTAMP:20261231T231035Z
+UID:627c83fb6b56bb0c50d5d10e52f15744
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -5041,8 +5021,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:f4433de719fa793937bf14930c3c1248
-DTSTAMP:20261231T231035Z
+UID:5544e086702e882ca019a419835dedee
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -5060,8 +5040,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ef826890760b135c7a60dcde677f51ee
-DTSTAMP:20261231T231035Z
+UID:b4f365771748a20d40fe1f9b46986b07
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -5079,8 +5059,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ca8cd3ca03eed167cef5b1251e2b3516
-DTSTAMP:20261231T231035Z
+UID:d9ed370d5e1563e72b6ecd7e39fe1a4d
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -5098,8 +5078,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:f45f43174b1ea54e2bcc0508b6a138b2
-DTSTAMP:20261231T231035Z
+UID:7890762311cd8e19993699c65f970053
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
@@ -5117,8 +5097,28 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:5799647011248019a6b92af5c87974c7
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Intercontinental GT-Challenge-Events im Überblick\nhttps:/
+ /www.motorsport-total.com/intercontinental-gt-challenge/termin-kalender\nM
+ ehr Intercontinental GT-Challenge-Infos\nhttps://www.motorsport-total.com/
+ intercontinental-gt-challenge/news
+DTSTART;TZID=Europe/Berlin:20270903T000000
+DTEND;TZID=Europe/Berlin:20270906T000000
+LOCATION:Intercontinental GT-Challenge: 1000 km Suzuka / Japan\, Suzuka
+SUMMARY:Intercontinental GT-Challenge: 1000 km Suzuka / Japan
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:ee6877fe220dbf010dee1d748dbc2709
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -5137,7 +5137,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:7600d46a836964a65c6954f5a260a256
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IndyCar-Events im Überblick\nhttps://www.motorsport-total.
  com/indycar/termin-kalender\nMehr IndyCar-Infos\nhttps://www.motorsport-to
@@ -5156,7 +5156,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:34bb47664a5bcc4a37c8961f866f8e10
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -5175,7 +5175,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5fee1615a4815d2fddeefcdb9e5457ff
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -5196,7 +5196,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa071347b55161ffbc6c1ca5cb8796b
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -5216,27 +5216,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:b965f04056e0badfda64a60e0ce3f325
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
- -total.com/formel-3/news
-DTSTART;TZID=Europe/Berlin:20270910T000000
-DTEND;TZID=Europe/Berlin:20270913T000000
-LOCATION:Formel 3: Spanien / Madrid\, Madrid
-SUMMARY:Formel 3: Spanien / Madrid
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:b6249b8de208dbd131a024ace96fc40c
-DTSTAMP:20261231T231035Z
+UID:97458a8e2b7726cdb2f1c309239081be
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -5254,8 +5235,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:02de7848775ba9db6421cc22cf6251ea
-DTSTAMP:20261231T231035Z
+UID:58645ac570e8774525ff26ef61c701fc
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -5275,8 +5256,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:84a2d6b7c86536fc2ccf5f3c57ebe191
-DTSTAMP:20261231T231035Z
+UID:ba63795784a9459ef753c8d940231fa1
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -5294,8 +5275,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ec3de428c5a1bc5ec004647184236d1e
-DTSTAMP:20261231T231035Z
+UID:5365d2aaf89d3e577695744c93bfbaf3
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -5313,8 +5294,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:4d265515d7a567e724c93ee0c9eff9ea
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
+ -total.com/formel-3/news
+DTSTART;TZID=Europe/Berlin:20270910T000000
+DTEND;TZID=Europe/Berlin:20270913T000000
+LOCATION:Formel 3: Spanien / Madrid\, Madrid
+SUMMARY:Formel 3: Spanien / Madrid
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:67488285d44e6d41f5b1a12d153c8981
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -5333,7 +5333,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:77152152832f43328c73170f1783e263
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -5352,7 +5352,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:59981add638ca0f7b9306b4430db1e0e
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -5371,7 +5371,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c1be8fda38c288ccf07dbe16925bdb
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -5389,27 +5389,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:b80f36ed77d9012cacce1657adbafe30
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
- .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
- -total.com/super-gt/news
-DTSTART;TZID=Europe/Berlin:20270918T000000
-DTEND;TZID=Europe/Berlin:20270920T000000
-LOCATION:Super GT: Sugo / Japan\, Sugo
-SUMMARY:Super GT: Sugo / Japan
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:27bcbb645f93d935c8d43cb278e12c21
-DTSTAMP:20261231T231035Z
+UID:2213a436a3186901ba65fdc227772ce9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -5427,8 +5408,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:06bc7a38857efc29bbd6715ce391bea0
-DTSTAMP:20261231T231035Z
+UID:b0ade13e29ad53239bcae8693540cc84
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -5446,8 +5427,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a10bef7912baf5dba83f559f0802281e
-DTSTAMP:20261231T231035Z
+UID:0a0d0decba8dd2d93835fc4b90eb6320
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -5465,8 +5446,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:e4bbe20a9036561c1c9a18c0f59002e5
-DTSTAMP:20261231T231035Z
+UID:86cde4d1ba6bc6e00d5128b054ed4be2
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
  /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
@@ -5484,8 +5465,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a3c4d224198099a3dd4ba106e9df3cb7
-DTSTAMP:20261231T231035Z
+UID:b0b85a62d982823706a5f3019676861d
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -5503,8 +5484,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:8b09c57286df33889f5f673547b3a05b
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
+ .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
+ -total.com/super-gt/news
+DTSTART;TZID=Europe/Berlin:20270918T000000
+DTEND;TZID=Europe/Berlin:20270920T000000
+LOCATION:Super GT: Sugo / Japan\, Sugo
+SUMMARY:Super GT: Sugo / Japan
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:37dd0126e601dd20f86f69b491899110
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -5523,7 +5523,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:65b9069eacc1c6b92a2403cfd05e66c1
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -5542,7 +5542,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e464371db774024a2228ed0830c06d5f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -5561,7 +5561,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:259eb9ed3029dee09c516ed361ad15a7
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -5580,27 +5580,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:eb35bb4d6db89a2e5102f0000c62ade3
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
- t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
- //www.motorsport-total.com/gt-masters/news
-DTSTART;TZID=Europe/Berlin:20270924T000000
-DTEND;TZID=Europe/Berlin:20270927T000000
-LOCATION:ADAC GT Masters: Sachsenring / Deutschland\, Sachsenring
-SUMMARY:ADAC GT Masters: Sachsenring / Deutschland
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:22e83fc5db37c64b068abd045d4846dc
-DTSTAMP:20261231T231035Z
+UID:6a9b8b26d30c4045b99d253fa020dab9
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -5618,8 +5599,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c985fb36f1afed879f3d1c580053d392
-DTSTAMP:20261231T231035Z
+UID:04daa512f1d821e0989f4359219df1e4
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -5637,8 +5618,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:caa6e4d95b6e4f9e42cd5603c9292f45
-DTSTAMP:20261231T231035Z
+UID:49f9a18db5ff61eeda64945703b3d003
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -5656,8 +5637,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:06efb3f6528e0b4286e8b9915e2d1fee
-DTSTAMP:20261231T231035Z
+UID:eae75828db32629ed50eb649301e31be
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
  dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
@@ -5675,8 +5656,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ad9258344d8af75875f9d05c73425df0
-DTSTAMP:20261231T231035Z
+UID:28b3eef7386b6378576c473e199daac4
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -5694,8 +5675,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c4a697011bb1f8e50b6328eebd6464a9
-DTSTAMP:20261231T231035Z
+UID:6edbde097278a7818a0fb5f3d4098104
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -5713,8 +5694,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5a77450beaa82b5f44fba3ba572170c7
-DTSTAMP:20261231T231035Z
+UID:e92ba1fcd44b417be25d037d51607f99
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -5732,8 +5713,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:cd4ecb099f0587ddb443f388642fb919
-DTSTAMP:20261231T231035Z
+UID:d10c44fc4c4129cde1c778b5c80cbb15
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -5751,8 +5732,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:750d6f8f21cf75dc4942a11c51ada603
-DTSTAMP:20261231T231035Z
+UID:c759b20f48131bf162eaedd6f62c9e6a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -5770,8 +5751,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:64fdd759bd47c26b33de3c0e843c0865
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
+ t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
+ //www.motorsport-total.com/gt-masters/news
+DTSTART;TZID=Europe/Berlin:20270924T000000
+DTEND;TZID=Europe/Berlin:20270927T000000
+LOCATION:ADAC GT Masters: Sachsenring / Deutschland\, Sachsenring
+SUMMARY:ADAC GT Masters: Sachsenring / Deutschland
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:97a80cd0a0f3932d263fd8f6dbfef51f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -5789,27 +5789,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:645d52db455fd7290da0cafb35b80252
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
- -total.com/formel-3/news
-DTSTART;TZID=Europe/Berlin:20271001T000000
-DTEND;TZID=Europe/Berlin:20271004T000000
-LOCATION:Formel 3: Türkei / Istanbul\, Istanbul
-SUMMARY:Formel 3: Türkei / Istanbul
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:812822303d1400ed34ff4a43d21cb3d4
-DTSTAMP:20261231T231035Z
+UID:ff83dd4f826b738f209f00f82ac35e78
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -5827,8 +5808,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:f1e0858aee6cef14307b4df378e545d5
-DTSTAMP:20261231T231035Z
+UID:1eaabb705b6f5357848663394432d7e1
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Supercup-Events im Überblick\nhttps://www.motorspo
  rt-total.com/porsche-supercup/termin-kalender\nMehr Porsche-Supercup-Infos
@@ -5846,8 +5827,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ac4d8eab8ed20dcdaa9386e58ff581a1
-DTSTAMP:20261231T231035Z
+UID:da1b23add1788e6eab4e7b98d29f9f5c
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -5865,8 +5846,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:683a2312b75dd75578cae444ac6b5304
-DTSTAMP:20261231T231035Z
+UID:efbb0ba3201fe7d3a10fff9d81f764f8
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -5884,8 +5865,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c0467a21aa40721373889caca8901670
-DTSTAMP:20261231T231035Z
+UID:7629a7dda92e72b97427fbb62a03400a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -5903,8 +5884,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:120bc6d355f1ba8d82cb10f905fa1e2e
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 3-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-3/termin-kalender\nMehr Formel 3-Infos\nhttps://www.motorsport
+ -total.com/formel-3/news
+DTSTART;TZID=Europe/Berlin:20271001T000000
+DTEND;TZID=Europe/Berlin:20271004T000000
+LOCATION:Formel 3: Türkei / Istanbul\, Istanbul
+SUMMARY:Formel 3: Türkei / Istanbul
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:e7a7253d73f6d43d8f88ef64bb750550
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -5923,7 +5923,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:19e29679efa1cd3acdb117f279529d97
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -5942,7 +5942,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:41791313a7e4342794c07a4d2828d9ab
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -5961,7 +5961,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4d9b3205b32c1453554343cd0ff80da6
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -5979,8 +5979,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:be6731963fe6e17290251180ec22fcca
-DTSTAMP:20261231T231035Z
+UID:4a95eb06f0c9856e90cb488eee34287e
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
+ /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
+ msa/news
+DTSTART;TZID=Europe/Berlin:20271006T000000
+DTEND;TZID=Europe/Berlin:20271010T000000
+LOCATION:IMSA: Petit Le Mans / Georgia\, Braselton
+SUMMARY:IMSA: Petit Le Mans / Georgia
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
+UID:bc854902f56bab9cac1a960eb9fd7e30
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Nürburgring-Langstrecken-Serie-Events im Überblick\nhttps:
  //www.motorsport-total.com/nuerburgring-langstrecken-serie/termin-kalender
@@ -5999,46 +6018,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:fe1a04af30e258a8dc05834ea6c7326d
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle IMSA-Events im Überblick\nhttps://www.motorsport-total.com
- /imsa/termin-kalender\nMehr IMSA-Infos\nhttps://www.motorsport-total.com/i
- msa/news
-DTSTART;TZID=Europe/Berlin:20271006T000000
-DTEND;TZID=Europe/Berlin:20271010T000000
-LOCATION:IMSA: Petit Le Mans / Georgia\, Braselton
-SUMMARY:IMSA: Petit Le Mans / Georgia
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:b55b1ec628530695c4989f539f221285
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
- dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
- news
-DTSTART;TZID=Europe/Berlin:20271008T000000
-DTEND;TZID=Europe/Berlin:20271011T000000
-LOCATION:DTM: Hockenheim / Deutschland\, Hockenheim
-SUMMARY:DTM: Hockenheim / Deutschland
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:c0a1e363993d55ceed27b40c970cff8f
-DTSTAMP:20261231T231035Z
+UID:78ff54ff19e6d28f5aed055ed3b5fdfa
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -6056,8 +6037,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:163902cefca6d7b1596b2507bc0b22c1
-DTSTAMP:20261231T231035Z
+UID:36179b04cb5eec78debb79072f125ebf
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT4 Germany-Events im Überblick\nhttps://www.motorspo
  rt-total.com/adac-gt4-germany/termin-kalender\nMehr ADAC GT4 Germany-Infos
@@ -6075,8 +6056,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ef118ac589f92e95fbfd7870df73d858
-DTSTAMP:20261231T231035Z
+UID:f7732dd13f01a7b28c93f39557d4e76e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle ADAC GT Masters-Events im Überblick\nhttps://www.motorspor
  t-total.com/gt-masters/termin-kalender\nMehr ADAC GT Masters-Infos\nhttps:
@@ -6094,8 +6075,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:c1cf5bbf60d1e8b8b3d2d710aa617921
-DTSTAMP:20261231T231035Z
+UID:13c8815afeb9cebc3680abaee6645f31
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Porsche-Carrera-Cup-Events im Überblick\nhttps://www.motor
  sport-total.com/porsche-carrera-cup/termin-kalender\nMehr Porsche-Carrera-
@@ -6113,8 +6094,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a6cb579ed219d122b40e2a19f63a6cfe
-DTSTAMP:20261231T231035Z
+UID:1967b6434ae70a975c50e3f68844f277
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -6133,8 +6114,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:d3b237bd2d76de5a0837239011252920
-DTSTAMP:20261231T231035Z
+UID:a88b6f986f83764555e16a0c0ea95b65
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -6152,8 +6133,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:966355264b1d817e9a8d9b0fcb6f4571
-DTSTAMP:20261231T231035Z
+UID:b5047084a64e94d3b1bea3328e5e3ce2
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -6171,8 +6152,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:35a8a10724521832130762abb94d04a7
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle DTM-Events im Überblick\nhttps://www.motorsport-total.com/
+ dtm/termin-kalender\nMehr DTM-Infos\nhttps://www.motorsport-total.com/dtm/
+ news
+DTSTART;TZID=Europe/Berlin:20271008T000000
+DTEND;TZID=Europe/Berlin:20271011T000000
+LOCATION:DTM: Hockenheim / Deutschland\, Hockenheim
+SUMMARY:DTM: Hockenheim / Deutschland
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:76e96b6139bb4a5c3d10d5b3976c94e8
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -6191,7 +6191,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0b39bdffdf44198987cf30f13f0d96a4
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle European-Le-Mans-Series-Events im Überblick\nhttps://www.m
  otorsport-total.com/european-le-mans-series/termin-kalender\nMehr European
@@ -6210,27 +6210,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ebd2689bdf687fa855a261a9b9cd1ee0
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
- otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
- otorsport-total.com/superbike/news
-DTSTART;TZID=Europe/Berlin:20271015T000000
-DTEND;TZID=Europe/Berlin:20271018T000000
-LOCATION:Superbike-WM: Portugal / Estoril\, Estoril
-SUMMARY:Superbike-WM: Portugal / Estoril
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:2ce9bf0834675dc6e1d90415468ebdca
-DTSTAMP:20261231T231035Z
+UID:451423fbc9367c4266c9b95b5252c2df
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-EM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/erc/termin-kalender\nMehr Rallye-EM-Infos\nhttps://www.motorsport-to
@@ -6248,8 +6229,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:1c05afe9ae1fcd8e8ba07a26513c91c0
-DTSTAMP:20261231T231035Z
+UID:78d0e50130b0acd99843821e367ac435
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -6267,8 +6248,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:53011fe1ec1ca3ac19cfc4bedf0a7ac1
-DTSTAMP:20261231T231035Z
+UID:a7a3a526aefa5238646a190d95bbf69e
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -6286,8 +6267,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:cb4f5bd6bf3779b973cbc50622e9881d
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
+ otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
+ otorsport-total.com/superbike/news
+DTSTART;TZID=Europe/Berlin:20271015T000000
+DTEND;TZID=Europe/Berlin:20271018T000000
+LOCATION:Superbike-WM: Portugal / Estoril\, Estoril
+SUMMARY:Superbike-WM: Portugal / Estoril
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:492331f998a5a16fca03fff5bce92666
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -6306,7 +6306,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:6cd36588a642b2e19b87b0ddb9d8d0cc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -6325,7 +6325,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:814161d25bf0c58a0bc756f17be7b0a7
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -6344,7 +6344,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:938747fec5d7161ab60335c51bdc259d
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle RCN-Events im Überblick\nhttps://www.motorsport-total.com/
  rcn/termin-kalender\nMehr RCN-Infos\nhttps://www.motorsport-total.com/rcn/
@@ -6363,7 +6363,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:78a78051ed249c0ab9ca9df0b4efd9fd
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -6382,7 +6382,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:baabc8cc5cda1e4f0fcb3242858448bd
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
  al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
@@ -6401,7 +6401,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:d13f344370965fea185a8184a4526041
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -6420,7 +6420,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:245fec7b03386711ffbbaa7a07bc84bb
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle GT-World-Challenge-Events im Überblick\nhttps://www.motors
  port-total.com/gt-world-challenge/termin-kalender\nMehr GT-World-Challenge
@@ -6439,7 +6439,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5cad16c6efc2927150017f6738c33c61
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -6458,7 +6458,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:dd6ecfc941fa1bcff4e5e518e0dd5c77
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -6477,7 +6477,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:862a7ea737fc0453d9070dd0201bf75a
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -6496,7 +6496,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f77e85445158a326bfa924513844b7c0
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -6515,7 +6515,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:43ff58efa6500033ea934e344706ef73
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -6534,7 +6534,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:1b3a22e8cca72baea7cd78dd19f54e6f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Deutsche Rallye-Meisterschaft-Events im Überblick\nhttps:/
  /www.motorsport-total.com/deutsche-rallye-meisterschaft/termin-kalender\nM
@@ -6554,27 +6554,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:a840ebc422f616a04b5f05e24e4f56ff
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
- .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
- -total.com/formel-2/news
-DTSTART;TZID=Europe/Berlin:20271029T000000
-DTEND;TZID=Europe/Berlin:20271101T000000
-LOCATION:Formel 2: Mexiko-Stadt / Mexiko-Stadt\, Mexiko-Stadt
-SUMMARY:Formel 2: Mexiko-Stadt / Mexiko-Stadt
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:b107e888c01616cbc5a231c76fdeb99b
-DTSTAMP:20261231T231035Z
+UID:e46a4f1187a9e3ffce9b80c916cd89e4
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -6592,8 +6573,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:6b0defe926a013c3e7b774191012c6d5
-DTSTAMP:20261231T231035Z
+UID:1f937f20be5970528a282bdfd06b0a79
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Superbike-WM-Events im Überblick\nhttps://www.motorsport-t
  otal.com/superbike/termin-kalender\nMehr Superbike-WM-Infos\nhttps://www.m
@@ -6611,8 +6592,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:d0a943f7002be821815473d62b140b9a
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
+ .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
+ -total.com/formel-2/news
+DTSTART;TZID=Europe/Berlin:20271029T000000
+DTEND;TZID=Europe/Berlin:20271101T000000
+LOCATION:Formel 2: Mexiko-Stadt / Mexiko-Stadt\, Mexiko-Stadt
+SUMMARY:Formel 2: Mexiko-Stadt / Mexiko-Stadt
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:08703f3394e88b6cd734257b5b031650
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -6631,7 +6631,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f47c2e7b836cd74e710c661deaf73a40
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -6650,7 +6650,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:018b9ecaeae819968acf287d4823540e
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -6669,7 +6669,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:aad8993514fdb7db654a63512a7a1107
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -6688,7 +6688,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:83587c54e46fac577f585b3a7d0fda22
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle WEC-Events im Überblick\nhttps://www.motorsport-total.com/
  wec/termin-kalender\nMehr WEC-Infos\nhttps://www.motorsport-total.com/wec/
@@ -6706,27 +6706,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:ffb2f4eac72109d06b1c159b1810befe
-DTSTAMP:20261231T231035Z
-CLASS:PUBLIC
-DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
- al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
- rt-total.com/nascar/news
-DTSTART;TZID=Europe/Berlin:20271106T000000
-DTEND;TZID=Europe/Berlin:20271108T000000
-LOCATION:NASCAR Cup: Martinsville / Virginia\, Martinsville
-SUMMARY:NASCAR Cup: Martinsville / Virginia
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-IMPORTANCE:TRUE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MS-OLK-ALLOWEXTERNCHECK:TRUE
-X-MS-OLK-AUTOSTARTCHECK:FALSE
-X-MS-OLK-CONFTYPE:FALSE
-END:VEVENT
-BEGIN:VEVENT
-UID:6dce5254adaa060467cf91ea6eab0464
-DTSTAMP:20261231T231035Z
+UID:13547d8f43f764ceb9709d7ae2eb0726
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -6744,8 +6725,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:1d0c0dc5c9d35189d36dcd53a550b40e
-DTSTAMP:20261231T231035Z
+UID:9949ea65ddd9a95fd9cd24a500117f86
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -6763,8 +6744,8 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
-UID:5c62530319d31d6b90b8aa36f8eb68b1
-DTSTAMP:20261231T231035Z
+UID:6de7cf1819e074ea71b1e30f365db32a
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -6782,8 +6763,27 @@ X-MS-OLK-AUTOSTARTCHECK:FALSE
 X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
+UID:ee8a33274a8c04f326c858bb90d8c300
+DTSTAMP:20270101T231043Z
+CLASS:PUBLIC
+DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
+ al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
+ rt-total.com/nascar/news
+DTSTART;TZID=Europe/Berlin:20271106T000000
+DTEND;TZID=Europe/Berlin:20271108T000000
+LOCATION:NASCAR Cup: Martinsville / Virginia\, Martinsville
+SUMMARY:NASCAR Cup: Martinsville / Virginia
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-IMPORTANCE:TRUE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MS-OLK-ALLOWEXTERNCHECK:TRUE
+X-MS-OLK-AUTOSTARTCHECK:FALSE
+X-MS-OLK-CONFTYPE:FALSE
+END:VEVENT
+BEGIN:VEVENT
 UID:e4c4e3dbebc8c0bd83655abe63dd40cc
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -6802,7 +6802,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:b3e555c5f0a04a610b3b14ee9979f824
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle NASCAR Cup-Events im Überblick\nhttps://www.motorsport-tot
  al.com/nascar/termin-kalender\nMehr NASCAR Cup-Infos\nhttps://www.motorspo
@@ -6821,7 +6821,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:50e44e461830b32227c012f74fc1e0cf
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -6840,7 +6840,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:f40b15ef11395fc0aacc309626056f67
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -6859,7 +6859,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:a85db450e740ee796f423fd181af2cba
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -6878,7 +6878,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:bd13153de08a31f957bb022fb3584742
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle F1-Academy-Events im Überblick\nhttps://www.motorsport-tot
  al.com/f1-academy/termin-kalender\nMehr F1-Academy-Infos\nhttps://www.moto
@@ -6897,7 +6897,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:145e36a7b9f21a39d603253cfc154dd3
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -6916,7 +6916,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:cad1860f6ce178a4288cb40f2358e221
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super GT-Events im Überblick\nhttps://www.motorsport-total
  .com/super-gt/termin-kalender\nMehr Super GT-Infos\nhttps://www.motorsport
@@ -6935,7 +6935,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:418405be27bb5ade56709a10fe434d35
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Rallye-WM-Events im Überblick\nhttps://www.motorsport-tota
  l.com/wrc/termin-kalender\nMehr Rallye-WM-Infos\nhttps://www.motorsport-to
@@ -6954,7 +6954,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:63317789fe78100c784b41eadd029eda
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Super Formula-Events im Überblick\nhttps://www.motorsport-
  total.com/super-formula/termin-kalender\nMehr Super Formula-Infos\nhttps:/
@@ -6973,7 +6973,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:0978f9aac112ef69b4cb461d26fee599
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Supercars-Events im Überblick\nhttps://www.motorsport-tota
  l.com/v8-supercars/termin-kalender\nMehr Supercars-Infos\nhttps://www.moto
@@ -6992,7 +6992,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:4e101a3d836df5c7fae1a4b2eda1be06
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto3-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto3/termin-kalender\nMehr Moto3-Infos\nhttps://www.motorsport-total.co
@@ -7011,7 +7011,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:8bad6379f010f6392b55a8a180ea88c3
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Moto2-Events im Überblick\nhttps://www.motorsport-total.co
  m/moto2/termin-kalender\nMehr Moto2-Infos\nhttps://www.motorsport-total.co
@@ -7030,7 +7030,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:e2d5665aade487c044df656f0b06b275
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle MotoGP-Events im Überblick\nhttps://www.motorsport-total.c
  om/motogp/termin-kalender\nMehr MotoGP-Infos\nhttps://www.motorsport-total
@@ -7049,7 +7049,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:a63529680ee4790808089a2a007b224c
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -7068,7 +7068,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:5bbc9dd2aba3267f726dce75fce01ab6
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -7087,7 +7087,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2963331a69889f70de21f2d46fcd3b5f
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 2-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-2/termin-kalender\nMehr Formel 2-Infos\nhttps://www.motorsport
@@ -7106,7 +7106,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:01eef65c7740ca7e86474298189c819e
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle Formel 1-Events im Überblick\nhttps://www.motorsport-total
  .com/formel-1/termin-kalender\nMehr Formel 1-Infos\nhttps://www.motorsport
@@ -7125,7 +7125,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:ddce8a0e8e9600c8e4effb5dae2d07a7
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
  t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
@@ -7145,7 +7145,7 @@ X-MS-OLK-CONFTYPE:FALSE
 END:VEVENT
 BEGIN:VEVENT
 UID:2baffaed6f07ec4e344c24cace989379
-DTSTAMP:20261231T231035Z
+DTSTAMP:20270101T231043Z
 CLASS:PUBLIC
 DESCRIPTION:Alle 24h Nürburgring-Events im Überblick\nhttps://www.motorspor
  t-total.com/24-stunden-vom-nuerburgring/termin-kalender\nMehr 24h Nürburgr
